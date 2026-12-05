@@ -1,4 +1,4 @@
-# Hyper Vite Starter
+# Hyper Island Tide
 
 Run these commands from this directory.
 
