@@ -1,5 +1,4 @@
-# Hyper Island Tide
-<img width="100" height="100" alt="Team 5 - Tide" src="https://github.com/user-attachments/assets/13130106-69e4-4948-bf6e-c04899be0f86" />
+<img width="100" height="100" alt="Team 5 - Tide" src="https://github.com/user-attachments/assets/13130106-69e4-4948-bf6e-c04899be0f86" /> #  Hyper Island Tide
 
 Run these commands from this directory.
 
