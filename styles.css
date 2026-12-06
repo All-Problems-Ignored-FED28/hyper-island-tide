@@ -51,6 +51,11 @@ button {
   font-size: 23px;
 }
 
+.tidelogo {
+  max-width: 50%;
+  border-radius: 45px;
+}
+
 .logo span,
 .avatar {
   display: inline-grid;
