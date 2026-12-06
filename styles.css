@@ -229,3 +229,14 @@ input {
   padding: 20px;
   color: var(--grey);
 }
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 170px minmax(0, 1fr);
+  }
+
+  .right-sidebar {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
