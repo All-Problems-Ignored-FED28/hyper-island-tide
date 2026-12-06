@@ -7,5 +7,54 @@
     <script defer type="module" src="./main.js"></script>
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <h1 class="logo">
+          <img src="./images/tide.jpeg" alt="Hyper Island - Tide" /> TIDE
+        </h1>
+        <nav>
+          <button class="nav active" data-view="Home">⌂ &nbsp; Home</button>
+          <button class="nav" data-view="Search">⚲ &nbsp; Search</button>
+          <button class="nav" data-view="Notifications">
+            ♧ &nbsp; Notifications
+          </button>
+          <button class="nav" data-view="Profile">♙ &nbsp; Profile</button>
+        </nav>
+        <button class="primary" id="new-post">New wave →</button>
+      </aside>
+      <main class="feed">
+        <header class="tabs">
+          <button class="tab active" data-tab="all">For you</button>
+          <button class="tab" data-tab="following">Following</button>
+        </header>
+        <form id="composer">
+          <span class="avatar dark">Y</span>
+          <input
+            id="post-input"
+            placeholder="What's on your mind?"
+            aria-label="New post"
+            required
+            maxlength="500"
+          />
+          <button class="primary" type="submit">Post →</button>
+        </form>
+        <section id="posts" aria-live="polite"></section>
+      </main>
+      <aside class="right-sidebar">
+        <input
+          type="search"
+          id="search"
+          placeholder="Search"
+          aria-label="Search posts"
+        />
+        <section class="trending">
+          <h2>High Tide</h2>
+          <button>#NewIdeas</button>
+          <button>#MorningWalk</button>
+          <button>#WeeklyLearning</button>
+        </section>
+      </aside>
+    </div>
+  </body>
 </html>
