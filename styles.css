@@ -273,3 +273,24 @@ input {
     padding: 12px;
   }
 }
+
+/* API feed additions */
+.avatar {
+  overflow: hidden;
+}
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.retry {
+  color: #151515;
+  text-decoration: underline;
+}
+button:focus-visible {
+  outline: 2px solid #151515;
+  outline-offset: 3px;
+}
+.post-tag {
+  color: #a83912;
+}
