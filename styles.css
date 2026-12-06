@@ -240,3 +240,36 @@ input {
     grid-row: 2;
   }
 }
+
+@media (max-width: 520px) {
+  .layout {
+    display: block;
+  }
+
+  .sidebar {
+    padding: 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  #e6e3da .nav {
+    font-size: 10px;
+    padding: 9px;
+  }
+
+  #new-post {
+    display: none;
+  }
+
+  #composer {
+    padding: 12px;
+    gap: 6px;
+  }
+
+  .primary {
+    padding: 12px;
+  }
+}
