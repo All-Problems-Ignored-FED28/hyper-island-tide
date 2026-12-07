@@ -1,3 +1,7 @@
-const title = document.querySelector("#title");
+import { getWaves } from "./api.js";
+import { renderWave } from "./render.js";
 
-title.textContent = "Hello, Vite!";
+const posts = document.querySelector("#posts");
+const waves = await getWaves();
+
+posts.append(...waves.map(renderWave));
