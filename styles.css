@@ -261,13 +261,13 @@ input {
     display: flex;
     flex-wrap: wrap;
   }
-  #e6e3da .nav {
+  .nav {
     font-size: 10px;
     padding: 9px;
   }
 
   #new-post {
-    display: none;
+    display: block;
   }
 
   #composer {
