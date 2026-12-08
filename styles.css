@@ -385,3 +385,13 @@ button:focus-visible {
 .compose-submit {
   width: 100%;
 }
+
+.post .avatar {
+  font-weight: bold;
+  color: var(--black);
+}
+
+.post .anonymous-avatar {
+  background: var(--black);
+  color: var(--orange);
+}
