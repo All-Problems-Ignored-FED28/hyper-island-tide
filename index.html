@@ -6,6 +6,7 @@
     <title>Hyper Island - Tide</title>
     <script defer type="module" src="./main.js"></script>
     <link rel="stylesheet" href="./styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
   </head>
   <body>
     <div class="layout">
@@ -18,14 +19,27 @@
           />
         </h1>
         <nav>
-          <button class="nav active" data-view="Home">⌂ &nbsp; Home</button>
-          <button class="nav" data-view="Search">⚲ &nbsp; Search</button>
-          <button class="nav" data-view="Notifications">
-            ♧ &nbsp; Notifications
+          <button class="nav active" data-view="Home">
+            <span class="material-symbols-rounded">flood</span>
+            Home
           </button>
-          <button class="nav" data-view="Profile">♙ &nbsp; Profile</button>
+          <button class="nav" data-view="Search">
+            <span class="material-symbols-rounded">explore</span>
+            Search
+          </button>
+          <button class="nav" data-view="Notifications">
+            <span class="material-symbols-rounded">notifications</span>
+            Notifications
+          </button>
+          <button class="nav" data-view="Profile">
+            <span class="material-symbols-rounded">person</span>
+            Profile
+          </button>
+          <button class="primary" id="new-post">
+            <span class="material-symbols-rounded">waves</span>
+            New wave →
+          </button>
         </nav>
-        <button class="primary" id="new-post">New wave →</button>
       </aside>
       <main class="feed">
         <header class="tabs">
@@ -55,12 +69,82 @@
           aria-label="Search posts"
         />
         <section class="trending">
-          <h2>High Tide</h2>
+          <h2>
+            <span class="material-symbols-rounded">tsunami</span>
+            High Tide
+          </h2>
+      
           <button>#NewIdeas</button>
           <button>#MorningWalk</button>
           <button>#WeeklyLearning</button>
         </section>
       </aside>
     </div>
+
+    <dialog id="post-modal" aria-labelledby="compose-title">
+      <form id="new-post-form">
+
+        <header class="compose-header">
+          <div>
+            <span class="compose-eyebrow">
+              TIDE / CREATE
+            </span>
+            <h2 id="compose-title">Make a new wave</h2>
+          </div>
+
+          <button
+            type="button"
+            id="close-modal"
+            aria-label="Close dialog"
+          >×</button>
+        </header>
+
+        <p class="compose-intro">
+          Share an idea, a thought or something you learned.
+        </p>
+
+        <label for="author-name">Your name</label>
+        <input
+          id="author-name"
+          name="author_name"
+          placeholder="Enter your name"
+          required
+          autofocus
+        />
+
+        <label for="wave-content">Your wave</label>
+        <textarea
+          id="wave-content"
+          name="content"
+          rows="5"
+          maxlength="500"
+          placeholder="What would you like to share?"
+          required
+        ></textarea>
+
+        <label for="wave-tag">Topic (optional)</label>
+        <input
+          id="wave-tag"
+          name="tag"
+          placeholder="#NewIdeas"
+        />
+
+        <label class="anonymous-option">
+          <input type="checkbox" name="is_anonymous" />
+          Display my post as anonymous
+        </label>
+
+        <p
+          id="compose-status"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+        <button class="primary compose-submit" type="submit">
+          Publish wave →
+        </button>
+
+      </form>
+    </dialog>
   </body>
 </html>

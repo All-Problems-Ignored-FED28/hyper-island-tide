@@ -23,3 +23,6 @@ async function loadFeed() {
 retryButton.addEventListener("click", loadFeed);
 
 loadFeed();
+import { postWave } from "./postWave.js";
+
+postWave();
