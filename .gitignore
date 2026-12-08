@@ -23,5 +23,6 @@ temp/
 # Dependencies and build output
 node_modules/
 dist/
+/.vscode/settings.json
 build/
 coverage/

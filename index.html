@@ -32,17 +32,6 @@
           <button class="tab active" data-tab="all">For you</button>
           <button class="tab" data-tab="following">Following</button>
         </header>
-        <form id="composer">
-          <span class="avatar dark">Y</span>
-          <input
-            id="post-input"
-            placeholder="What's on your mind?"
-            aria-label="New post"
-            required
-            maxlength="500"
-          />
-          <button class="primary" type="submit">Post →</button>
-        </form>
         <section id="posts" aria-live="polite"></section>
       </main>
       <aside class="right-sidebar">
@@ -60,5 +49,71 @@
         </section>
       </aside>
     </div>
+
+    <dialog id="post-modal" aria-labelledby="compose-title">
+      <form id="new-post-form">
+
+        <header class="compose-header">
+          <div>
+            <span class="compose-eyebrow">
+              TIDE / CREATE
+            </span>
+            <h2 id="compose-title">Make a new wave</h2>
+          </div>
+
+          <button
+            type="button"
+            id="close-modal"
+            aria-label="Close dialog"
+          >×</button>
+        </header>
+
+        <p class="compose-intro">
+          Share an idea, a thought or something you learned.
+        </p>
+
+        <label for="author-name">Your name</label>
+        <input
+          id="author-name"
+          name="author_name"
+          placeholder="Enter your name"
+          required
+          autofocus
+        />
+
+        <label for="wave-content">Your wave</label>
+        <textarea
+          id="wave-content"
+          name="content"
+          rows="5"
+          maxlength="500"
+          placeholder="What would you like to share?"
+          required
+        ></textarea>
+
+        <label for="wave-tag">Topic (optional)</label>
+        <input
+          id="wave-tag"
+          name="tag"
+          placeholder="#NewIdeas"
+        />
+
+        <label class="anonymous-option">
+          <input type="checkbox" name="is_anonymous" />
+          Display my post as anonymous
+        </label>
+
+        <p
+          id="compose-status"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+        <button class="primary compose-submit" type="submit">
+          Publish wave →
+        </button>
+
+      </form>
+    </dialog>
   </body>
 </html>

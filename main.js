@@ -1,3 +1,3 @@
-const title = document.querySelector("#title");
+import { postWave } from "./postWave.js";
 
-title.textContent = "Hello, Vite!";
+postWave();
