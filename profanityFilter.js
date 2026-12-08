@@ -1,16 +1,47 @@
 const profanity = [
-  { target: 'shit', replacement: 'poop' },
-  { target: 'piss', replacement: 'wee wee' },
+  // fuck
   { target: 'fuck', replacement: 'fudge' },
-  { target: 'cunt', replacement: 'see you next tuesday' },
-  { target: 'cock', replacement: 'willy' },
   { target: 'fucker', replacement: 'fudger' },
   { target: 'fucking', replacement: 'fudging' },
-  { target: 'twat', replacement: 'pregnant goldfish' },
-  { target: 'pissing', replacement: 'wee weeing' },
   { target: 'fucked', replacement: 'fudged' },
+  { target: 'motherfucker', replacement: 'dad' },
+  { target: 'motherfucking', replacement: 'reproducing' },
+  { target: 'clusterfuck', replacement: 'awkward situation' },
+  { target: 'fucks', replacement: 'fudges' },
+  { target: 'fuckhead', replacement: 'fudgehead' },
+
+  // shit
+  { target: 'shit', replacement: 'poop' },
   { target: 'shitting', replacement: 'pooping' },
   { target: 'shitter', replacement: 'pooper' },
   { target: 'shittier', replacement: 'poopier' },
+  { target: 'bullshit', replacement: 'bovine doodie' },
+  { target: 'horseshit', replacement: 'equestrian waste' },
+  { target: 'shithead', replacement: 'poopy head' },
+  { target: 'shitty', replacement: 'poopy' },
+  { target: 'shitshow', replacement: '2026 manchester united' },
+  { target: 'shits', replacement: 'poops' },
+
+  // piss
+  { target: 'piss', replacement: 'wee wee' },
+  { target: 'pissing', replacement: 'wee wee-ing' },
   { target: 'pisser', replacement: 'wee wee-er' },
+  { target: 'pissed', replacement: 'wee wee-d' },
+
+  // ass
+  { target: 'ass', replacement: 'bum' },
+  { target: 'asshole', replacement: 'bumhole' },
+  { target: 'dumbass', replacement: 'butthead' },
+
+  // dick...
+  { target: 'dick', replacement: 'willy' },
+  { target: 'dicks', replacement: 'willies' },
+  { target: 'dickhead', replacement: 'numpty' },
+  { target: 'cock', replacement: 'willy' },
+
+  // cunt...
+  { target: 'cunt', replacement: 'see you next tuesday' },
+  { target: 'twat', replacement: 'pregnant goldfish' },
+  { target: 'pussy', replacement: 'cat' },
+  { target: 'cunts', replacement: 'see you next tuesday' },
 ];
