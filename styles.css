@@ -134,7 +134,7 @@ nav {
 
 #new-post {
   width: 100%;
-  margin-top: 20px;
+  margin-top: 5px;
 }
 
 .feed {
@@ -296,10 +296,6 @@ input {
   #e6e3da .nav {
     font-size: 10px;
     padding: 9px;
-  }
-
-  #new-post {
-    display: none;
   }
 
   #composer {
