@@ -1,0 +1,16 @@
+const profanity = [
+  { target: 'shit', replacement: 'poop' },
+  { target: 'piss', replacement: 'wee wee' },
+  { target: 'fuck', replacement: 'fudge' },
+  { target: 'cunt', replacement: 'see you next tuesday' },
+  { target: 'cock', replacement: 'willy' },
+  { target: 'fucker', replacement: 'fudger' },
+  { target: 'fucking', replacement: 'fudging' },
+  { target: 'twat', replacement: 'pregnant goldfish' },
+  { target: 'pissing', replacement: 'wee weeing' },
+  { target: 'fucked', replacement: 'fudged' },
+  { target: 'shitting', replacement: 'pooping' },
+  { target: 'shitter', replacement: 'pooper' },
+  { target: 'shittier', replacement: 'poopier' },
+  { target: 'pisser', replacement: 'wee wee-er' },
+];
