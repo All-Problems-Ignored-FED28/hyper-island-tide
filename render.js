@@ -1,3 +1,10 @@
+import { likeWave } from "./api.js";
+
+function getLikeLabel(likes) {
+  const likeWord = likes === 1 ? "like" : "likes";
+  return `Like this wave, ${likes} ${likeWord}`;
+}
+
 export function renderWave(wave) {
   const item = document.createElement("article");
   item.className = "post";
@@ -20,9 +27,19 @@ export function renderWave(wave) {
   likeIcon.className = "material-symbols-rounded";
   likeIcon.setAttribute("aria-hidden", "true");
   likeIcon.textContent = "favorite";
-  likeButton.append(likeIcon, document.createTextNode(wave.likes));
-  const likeWord = wave.likes === 1 ? "like" : "likes";
-  likeButton.setAttribute("aria-label", `Like this wave, ${wave.likes} ${likeWord}`);
+  const likeCount = document.createTextNode(wave.likes);
+  likeButton.append(likeIcon, likeCount);
+  likeButton.setAttribute("aria-label", getLikeLabel(wave.likes));
+  likeButton.setAttribute("aria-pressed", "false");
+
+  likeButton.addEventListener("click", async () => {
+    const updatedWave = await likeWave(wave.id);
+
+    likeCount.textContent = updatedWave.likes;
+    likeButton.setAttribute("aria-label", getLikeLabel(updatedWave.likes));
+    likeButton.setAttribute("aria-pressed", "true");
+    likeButton.classList.add("selected");
+  });
 
   actions.append(likeButton);
   body.append(author, content, actions);
