@@ -293,7 +293,7 @@ input {
     display: flex;
     flex-wrap: wrap;
   }
-  #e6e3da .nav {
+  .nav {
     font-size: 10px;
     padding: 9px;
   }
@@ -327,4 +327,53 @@ button:focus-visible {
 }
 .post-tag {
   color: #a83912;
+}
+
+/* New Wave dialog */
+#post-modal {
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  overflow: auto;
+  border: 0;
+  border-radius: 24px;
+  padding: clamp(18px, 5vw, 30px);
+  color: var(--black);
+  background: var(--white);
+  box-shadow: 0 20px 70px #0003;
+}
+
+#post-modal::backdrop {
+  background: #0008;
+}
+
+#new-post-form {
+  display: grid;
+  gap: 10px;
+}
+
+.compose-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+#new-post-form input:not([type="checkbox"]),
+#new-post-form textarea {
+  width: 100%;
+  border: 1px solid #aaa;
+  border-radius: 12px;
+  padding: 12px;
+  font: inherit;
+  background: var(--white);
+  color: var(--black);
+}
+
+#new-post-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.compose-submit {
+  width: 100%;
 }
