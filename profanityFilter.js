@@ -56,3 +56,14 @@ const profanityRegex = new RegExp(
   `\\b(${profanity.map((item) => item.target).join('|')})\\b`,
   'gi',
 );
+
+// Keep original post capitalization
+function matchCase(original, replacement) {
+  if (original === original.toUpperCase()) {
+    return replacement.toUpperCase();
+  }
+  if (original[0] === original[0].toUpperCase()) {
+    return replacement[0].toUpperCase() + replacement.slice(1);
+  }
+  return replacement;
+}
