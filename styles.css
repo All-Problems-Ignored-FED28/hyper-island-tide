@@ -69,7 +69,6 @@ button {
 }
 
 
-
 nav {
   display: grid;
   gap: 6px;
@@ -140,6 +139,10 @@ nav {
 .feed {
   border-right: 1px solid var(--line);
   min-width: 0;
+}
+
+.feed span {
+  margin-left: 5px;
 }
 
 .tabs {
