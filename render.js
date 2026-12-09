@@ -1,8 +1,26 @@
 import { likeWave } from "./api.js";
 
+const STORAGE_KEY = "likedWaves";
+
 function getLikeLabel(likes) {
   const likeWord = likes === 1 ? "like" : "likes";
   return `Like this wave, ${likes} ${likeWord}`;
+}
+
+function getLikedWaves() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? [];
+  } catch {
+    return [];
+  }
+}
+
+function saveLikedWave(id) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify([...getLikedWaves(), id]));
+}
+
+function showLikeStatus(message) {
+  document.querySelector("#like-status").textContent = message;
 }
 
 export function renderWave(wave) {
@@ -32,13 +50,32 @@ export function renderWave(wave) {
   likeButton.setAttribute("aria-label", getLikeLabel(wave.likes));
   likeButton.setAttribute("aria-pressed", "false");
 
-  likeButton.addEventListener("click", async () => {
-    const updatedWave = await likeWave(wave.id);
-
-    likeCount.textContent = updatedWave.likes;
-    likeButton.setAttribute("aria-label", getLikeLabel(updatedWave.likes));
+  function markAsLiked() {
+    likeButton.disabled = true;
     likeButton.setAttribute("aria-pressed", "true");
     likeButton.classList.add("selected");
+  }
+
+  if (getLikedWaves().includes(wave.id)) {
+    markAsLiked();
+  }
+
+  likeButton.addEventListener("click", async () => {
+    likeButton.disabled = true;
+    showLikeStatus("");
+
+    try {
+      const updatedWave = await likeWave(wave.id);
+
+      likeCount.textContent = updatedWave.likes;
+      likeButton.setAttribute("aria-label", getLikeLabel(updatedWave.likes));
+      saveLikedWave(wave.id);
+      markAsLiked();
+    } catch (error) {
+      console.error(error);
+      likeButton.disabled = false;
+      showLikeStatus("Could not like the wave. Please try again.");
+    }
   });
 
   actions.append(likeButton);

@@ -239,6 +239,10 @@ input {
   color: var(--orange);
 }
 
+.actions button:disabled {
+  cursor: default;
+}
+
 .right-sidebar {
   padding: 20px;
 }
