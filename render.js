@@ -19,6 +19,7 @@ export function renderWave(wave) {
 
   relTime.textContent = getRelativeTime(wave.created_at);
 
+  //merge conflit line
   body.append(author, relTime, content);
   item.append(body);
 
