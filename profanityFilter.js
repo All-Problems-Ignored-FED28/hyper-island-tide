@@ -50,3 +50,9 @@ const profanity = [
 const swapMap = new Map(
   profanity.map((item) => [item.target.toLowerCase(), item, replacement]),
 );
+
+// Ensure only exact matches are filtered to protect words like "pass" being flagged
+const profanityRegex = new RegExp(
+  `\\b(${profanity.map((item) => item.target).join('|')})\\b`,
+  'gi',
+);
