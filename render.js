@@ -2,7 +2,7 @@ export function renderWave(wave) {
   const item = document.createElement("article");
   item.className = "post";
 
- // add avatar
+ // add avatar updated
   const avatar = document.createElement("div");
   avatar.className = "avatar";
 
