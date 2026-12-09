@@ -12,7 +12,7 @@ async function loadFeed() {
 
   try {
     const waves = await getWaves();
-    posts.replaceChildren(...waves.map(filterWave).waves.map(renderWave));
+    posts.replaceChildren(...waves.map(filterWave).map(renderWave));
     feedStatus.textContent = waves.length === 0 ? 'No waves yet.' : '';
   } catch (error) {
     console.error(error);
