@@ -32,7 +32,7 @@ export function renderWave(wave) {
 
   //merge conflit line
   body.append(author, relTime, content);
-  item.append(body,avatar);
+  item.append(avatar,body);
 
   return item;
 
