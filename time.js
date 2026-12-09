@@ -1,14 +1,14 @@
 export function getRelativeTime(value) {
   // Check if value is not empty
   if (!value) {
-    return '';
+    return "";
   }
 
   const timestamp = new Date(value).getTime();
 
   // check is timestamp is valid
   if (!Number.isFinite(timestamp)) {
-    return '';
+    return "";
   }
 
   // Calculate time Difference
@@ -20,21 +20,21 @@ export function getRelativeTime(value) {
   const days = Math.floor(minutes / 1440);
 
   // Format relative time
-  if (minutes < 1) {
-    return 'now';
+    if (minutes < 1) {
+    return "now";
   }
 
-  if (minutes < 60) {
+    if (minutes < 60) {
     return `${minutes}m`;
-  }
+    }
 
-  if (minutes < 1440) {
+    if (minutes < 1440) {
     return `${hours}h`;
-  }
+    }
 
-  if (days < 30) {
+    if (days < 30) {
     return `${days}d`;
-  }
+    }
 
-  return '';
+    return "";
 }
