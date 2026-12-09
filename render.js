@@ -2,6 +2,17 @@ export function renderWave(wave) {
   const item = document.createElement("article");
   item.className = "post";
 
+ // add avatar
+  const avatar = document.createElement("div");
+  avatar.className = "avatar";
+
+  if (wave.is_anonymous) {
+    avatar.textContent = "?";
+    avatar.classList.add("anonymous-avatar");
+  } else {
+    avatar.textContent = wave.author_name.charAt(0).toUpperCase();
+  }
+// ----------------------
   const body = document.createElement("div");
   body.className = "post-content";
 
@@ -12,7 +23,7 @@ export function renderWave(wave) {
   content.textContent = wave.content;
 
   body.append(author, content);
-  item.append(body);
+  item.append(avatar, body);
 
   return item;
 }
