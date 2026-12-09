@@ -93,6 +93,10 @@ nav {
   border-radius: 30px;
 }
 
+.feed span {
+  margin-left: 5px;
+}
+
 /* Google Material Symbols */
 .material-symbols-rounded {
   display: inline-flex;
@@ -369,7 +373,7 @@ button:focus-visible {
   gap: 12px;
 }
 
-#new-post-form input:not([type="checkbox"]),
+#new-post-form input:not([type='checkbox']),
 #new-post-form textarea {
   width: 100%;
   border: 1px solid #aaa;
