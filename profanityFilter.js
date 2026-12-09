@@ -76,3 +76,13 @@ function cleanText(text) {
     return replacement ? matchCase(match, replacement) : match;
   });
 }
+
+// Take wave and return the clean, profanity free version
+export function filterWave(wave) {
+  return {
+    ...wave,
+    author_name: cleanText(wave.author_name),
+    content: cleanText(wave.content),
+    tag: cleanText(wave.tag),
+  };
+}
