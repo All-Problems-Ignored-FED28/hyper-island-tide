@@ -48,7 +48,7 @@ const profanity = [
 
 // Lookup map from profanity array
 const swapMap = new Map(
-  profanity.map((item) => [item.target.toLowerCase(), item, replacement]),
+  profanity.map((item) => [item.target.toLowerCase(), item.replacement]),
 );
 
 // Ensure only exact matches are filtered to protect words like "pass" being flagged
