@@ -67,3 +67,12 @@ function matchCase(original, replacement) {
   }
   return replacement;
 }
+
+// Replace naughty words with less naughty words
+function cleanText(text) {
+  if (!text) return text;
+  return text.replace(profanityRegex, (match) => {
+    const replacement = swapMap.get(match.toLowerCase());
+    return replacement ? matchCase(match, replacement) : match;
+  });
+}
