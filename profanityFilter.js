@@ -45,3 +45,8 @@ const profanity = [
   { target: 'pussy', replacement: 'cat' },
   { target: 'cunts', replacement: 'see you next tuesday' },
 ];
+
+// Lookup map from profanity array
+const swapMap = new Map(
+  profanity.map((item) => [item.target.toLowerCase(), item, replacement]),
+);
