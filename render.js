@@ -1,3 +1,5 @@
+import { getRelativeTime } from "./time.js";
+
 export function renderWave(wave) {
   const item = document.createElement("article");
   item.className = "post";
@@ -17,6 +19,7 @@ export function renderWave(wave) {
   body.className = "post-content";
 
   const author = document.createElement("strong");
+
   author.textContent = wave.is_anonymous ? "Anonymous" : wave.author_name;
 
   const content = document.createElement("p");
@@ -26,4 +29,5 @@ export function renderWave(wave) {
   item.append(avatar, body);
 
   return item;
+
 }
