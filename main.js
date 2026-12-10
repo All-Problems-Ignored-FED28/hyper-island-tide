@@ -42,7 +42,7 @@ searchInput.addEventListener("input", handleSearch);
 
 // Load API posts
 async function loadFeed() {
-  feedStatus.textContent = "Loading waves...";
+  feedStatus.textContent = 'Loading waves...';
   retryButton.hidden = true;
 
   try {
@@ -59,7 +59,7 @@ async function loadFeed() {
   }
 }
 
-retryButton.addEventListener("click", loadFeed);
+retryButton.addEventListener('click', loadFeed);
 
 loadFeed();
 
