@@ -1,6 +1,6 @@
 const API_URL = "https://hyperchirp.vercel.app/api/chirps";
 
-export async function getWaves(limit = 10) {
+export async function getWaves(limit = 100) {
   const response = await fetch(`${API_URL}?limit=${limit}`);
 
   if (!response.ok) {

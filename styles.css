@@ -69,7 +69,6 @@ button {
 }
 
 
-
 nav {
   display: grid;
   gap: 6px;
@@ -92,6 +91,10 @@ nav {
   text-align: left;
   padding: 13px;
   border-radius: 30px;
+}
+
+.feed span {
+  margin-left: 5px;
 }
 
 /* Google Material Symbols */
@@ -140,6 +143,10 @@ nav {
 .feed {
   border-right: 1px solid var(--line);
   min-width: 0;
+}
+
+.feed span {
+  margin-left: 5px;
 }
 
 .tabs {
@@ -378,7 +385,7 @@ button:focus-visible {
   gap: 12px;
 }
 
-#new-post-form input:not([type="checkbox"]),
+#new-post-form input:not([type='checkbox']),
 #new-post-form textarea {
   width: 100%;
   border: 1px solid #aaa;
@@ -396,4 +403,14 @@ button:focus-visible {
 
 .compose-submit {
   width: 100%;
+}
+
+.post .avatar {
+  font-weight: bold;
+  color: var(--black);
+}
+
+.post .anonymous-avatar {
+  background: var(--black);
+  color: var(--orange);
 }
