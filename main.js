@@ -2,6 +2,7 @@ import { getWaves } from "./api.js";
 import { renderWave } from "./render.js";
 import { searchWaves } from "./search.js";
 import { postWave } from "./postWave.js"
+import { renderTrending } from "./trends.js";
 
 const posts = document.querySelector("#posts");
 const feedStatus = document.querySelector("#feed-status");
@@ -49,6 +50,8 @@ async function loadFeed() {
     allWaves = await getWaves();
 
     renderFeed(allWaves);
+
+    renderTrending(allWaves);
 
   } catch (error) {
     console.error(error);
