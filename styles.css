@@ -230,12 +230,24 @@ input {
 }
 
 .actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   padding: 2px 0;
   font-size: 13px;
 }
 
+.actions .material-symbols-rounded {
+  font-size: 16px;
+  font-variation-settings: "FILL" 0;
+}
+
 .actions .selected {
   color: var(--orange);
+}
+
+.actions button:disabled {
+  cursor: default;
 }
 
 .right-sidebar {
