@@ -1,4 +1,5 @@
 import { likeWave } from "./api.js";
+import { filterWave } from "./profanityFilter.js";
 
 const STORAGE_KEY = "likedWaves";
 
@@ -25,6 +26,7 @@ function showLikeStatus(message) {
 import { getRelativeTime } from "./time.js";
 
 export function renderWave(wave) {
+  wave = filterWave(wave);
   const item = document.createElement('article');
   item.className = 'post';
 
