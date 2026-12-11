@@ -49,6 +49,13 @@ export function renderWave(wave) {
   const content = document.createElement('p');
   content.textContent = wave.content;
 
+  const tag = document.createElement("p");
+
+  if (wave.tag) {
+    tag.className = "post-tag";
+    tag.textContent = `#${wave.tag}`;
+  }
+
   const actions = document.createElement("div");
   actions.className = "actions";
 
@@ -100,7 +107,8 @@ export function renderWave(wave) {
   relTime.textContent = getRelativeTime(wave.created_at);
 
   //merge conflit line
-  body.append(author, relTime, content);
+  body.append(author, relTime, content, tag);
+
   item.append(avatar,body);
 
   return item;
