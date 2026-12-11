@@ -46,8 +46,12 @@ export function renderWave(wave) {
 
   author.textContent = wave.is_anonymous ? "Anonymous" : wave.author_name;
 
+  const tag = document.createElement("p");
+
   const content = document.createElement('p');
   content.textContent = wave.content;
+
+  console.log("tag element: " + tag);
 
   const actions = document.createElement("div");
   actions.className = "actions";
@@ -99,8 +103,13 @@ export function renderWave(wave) {
 
   relTime.textContent = getRelativeTime(wave.created_at);
 
-  //merge conflit line
-  body.append(author, relTime, content);
+  if (wave.tag != null) {
+    tag.className = "post-tag";
+    tag.textContent = `#${wave.tag}`;
+  }
+
+  body.append(author, relTime, content, tag);
+
   item.append(avatar,body);
 
   return item;
